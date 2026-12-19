@@ -1,7 +1,5 @@
 # HR Policy Assistant (RAG)
 
-- **Course:** Agentic AI — Batch 105
-- **Instructor:** Sir Zeeshan Ali (P2P Clouds, Lahore, Pakistan)
 
 ## Problem Statement
 
